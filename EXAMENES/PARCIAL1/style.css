@@ -1,0 +1,48 @@
+header{
+    background-color: blue;
+    margin: 0px;
+}
+
+
+body{
+    background-color: grey;
+}
+
+.inicio{
+    background-color: white;
+    align-items: calc(center);
+}
+
+.sobre{
+    background-color: white;
+}
+
+.contacto{
+    background-color: white;
+}
+
+a{
+    color: white;
+    align-items: end;
+}
+
+.logo{
+    width: 100px;
+}
+
+img{
+    align-items: center;    
+}
+
+.menu{
+    padding-left: 1250px;
+}
+
+h2{
+    font-size: 25px;
+    text-align: center;
+}
+
+p{
+    padding: 20px;
+}
